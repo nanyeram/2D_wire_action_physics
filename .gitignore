@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Local experiment exports
+**/results/wire_experiments.csv
+
+# Local submission files
+/*.docx
+/*.pdf
+/*.zip
